@@ -336,7 +336,7 @@ footer {
 
 .head-first {
     height: 90vh;
-    color: #470101;
+    color: #9B0002;
     background-image: url('../img/illu-head-travaux.png');
     background-size: 100vh;
     background-repeat: no-repeat;
@@ -350,7 +350,7 @@ footer {
 .head-first h1 {
     padding-top: 25px;
     font-size: 3rem;
-    color: #841010;
+    color: #9B0002;
     margin-left: 15px;
 }
 
@@ -367,6 +367,8 @@ footer {
 .petit-txt p {
     font-family: 'Melodrama';
     font-size: 2rem;
+    font-weight: 400;
+    background-color: #fff8f19f;
 }
 
 .sect {
@@ -1176,12 +1178,12 @@ footer h4 {
 
 .eno2 {
     left: 100px;
-    width: 50% !important;
+    width: 35% !important;
 }
 
 .eno3 {
     left: 300px;
-    width: 45% !important;
+    width: 40% !important;
 }
 
 .eno4 {
@@ -1218,13 +1220,17 @@ footer h4 {
     font-size: 2.2rem;
 }
 
+.cellule ul {
+    margin: 0 50px;
+}
+
 .cellule li {
     font-size: 1.8rem;
     margin-bottom: 50px;
 }
 
 .cocktail {
-    right: 0;
+    right: -50px;
 }
 
 .txt-passer p {
@@ -1265,6 +1271,10 @@ footer h4 {
 
 .head-travaux p {
     font-size: 3rem;
+}
+
+.work-head p {
+    font-size: 1.1rem !important;
 }
 
 .work-title {
@@ -1380,8 +1390,12 @@ footer h4 {
 }
 
 .petit-txt p {
-    font-size: 4.5rem;
+    font-size: 3.5rem;
     margin: 0 5%;
+}
+
+.petit-txt {
+    padding-top: 0;
 }
 
 .head-first h1:nth-of-type(2) {
@@ -1433,17 +1447,17 @@ footer h4 {
 
 .eno1 {
     left: 50px;
-    width: 28% !important;
+    width: 25% !important;
 }
 
 .eno2 {
-    left: 150px;
-    width: 50% !important;
+    left: 200px;
+    width: 30% !important;
 }
 
 .eno3 {
     left: 400px;
-    width: 50% !important;
+    width: 37% !important;
 }
 
 .eno4 {
@@ -1514,8 +1528,12 @@ a.button:hover {
     font-size: 2.5rem !important;
 }
 
+.illu-up {
+    width: 200%;
+}
+
 .aptitude .liste {
-    padding: 100px 0;
+    padding: 150px 0;
 }
 
 .progress {
@@ -1536,6 +1554,10 @@ a.button:hover {
 
 .parcours .phrase {
     font-size: 2.5rem;
+}
+
+.cellule ul {
+    margin: 0 75px;
 }
 
 .cellule li {
@@ -1629,7 +1651,7 @@ footer h4 {
 }
 
 .eno1 {
-    bottom: -40%;
+    bottom: -60%;
     left: 50px;
     width: 20% !important;
 }
@@ -1640,14 +1662,14 @@ footer h4 {
 }
 
 .eno3 {
-    top: 25%;
-    left: 500px;
-    width: 45% !important;
+    top: 20%;
+    left: 650px;
+    width: 35% !important;
 }
 
 .eno4 {
     right: 50px;
-    width: 25% !important;
+    width: 20% !important;
 }
 
 .head-propos {
@@ -1694,6 +1716,10 @@ footer h4 {
      grid-template-columns: 10rem 1fr auto;
 }    
     /*-----Taille texte TRAVAUX-----*/
+
+.work-head p {
+    font-size: 1.5rem !important;
+}
 
 .work-title {
     font-size: 4rem;
